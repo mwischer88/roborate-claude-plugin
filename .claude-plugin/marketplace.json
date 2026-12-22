@@ -1,0 +1,15 @@
+{
+  "name": "roborate",
+  "description": "The Roborate plugin for Claude: research products sold in the US.",
+  "owner": {
+    "name": "Roborate",
+    "url": "https://roborate.ai"
+  },
+  "plugins": [
+    {
+      "name": "roborate",
+      "source": "./",
+      "description": "Research US products with Roborate: specifications, grades, offers, price history and owner reviews."
+    }
+  ]
+}

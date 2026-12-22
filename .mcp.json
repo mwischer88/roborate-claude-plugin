@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "roborate": {
+      "type": "http",
+      "url": "https://roborate.ai/mcp"
+    }
+  }
+}
