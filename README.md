@@ -34,7 +34,7 @@ Claude uses the skill when a question calls for it. In Claude Code you can also 
 In Claude Code 2.1.275 or later:
 
 ```
-/plugin install roborate --marketplace mwischer88/roborate-claude-plugin
+/plugin install roborate --marketplace roborateai/roborate-claude-plugin
 ```
 
 ## Limits

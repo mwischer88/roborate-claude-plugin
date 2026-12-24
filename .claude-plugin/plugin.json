@@ -5,7 +5,7 @@
   "description": "Research US products with Roborate: search the catalog, compare specifications and grades, check offers and price history, and read owner reviews. Read-only, no sign-in.",
   "author": { "name": "Roborate", "url": "https://roborate.ai" },
   "homepage": "https://roborate.ai",
-  "repository": "https://github.com/mwischer88/roborate-claude-plugin",
+  "repository": "https://github.com/roborateai/roborate-claude-plugin",
   "license": "MIT",
   "keywords": ["products", "shopping", "reviews", "prices", "price-history", "comparison"],
   "icon": "./assets/roborate.svg",
